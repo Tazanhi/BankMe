@@ -1,0 +1,541 @@
+[
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "31.10.2026",
+      "amount": 240,
+      "description": "Opening account balance",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "01.11.2026",
+      "amount": 1150,
+      "description": "Student job salary",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "02.11.2026",
+      "amount": -420,
+      "description": "Student residence rent",
+      "category": "Housing",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "03.11.2026",
+      "amount": -135,
+      "description": "Health insurance",
+      "category": "Health",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "04.11.2026",
+      "amount": -63,
+      "description": "Deutschlandticket",
+      "category": "Transport",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "07.11.2026",
+      "amount": -12.99,
+      "description": "Mobile phone plan",
+      "category": "Other",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "02.11.2026",
+      "amount": -22.2,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "03.11.2026",
+      "amount": -5.9,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "04.11.2026",
+      "amount": -16.22,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "06.11.2026",
+      "amount": -22.75,
+      "description": "Aldi",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "06.11.2026",
+      "amount": -3.0,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "08.11.2026",
+      "amount": -20.98,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "09.11.2026",
+      "amount": -3.61,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "10.11.2026",
+      "amount": -16.16,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "12.11.2026",
+      "amount": -15.77,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "12.11.2026",
+      "amount": -6.5,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "14.11.2026",
+      "amount": -26.46,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "15.11.2026",
+      "amount": -5.93,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "16.11.2026",
+      "amount": -10.74,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "18.11.2026",
+      "amount": -19.35,
+      "description": "Aldi",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "18.11.2026",
+      "amount": -4.51,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "20.11.2026",
+      "amount": -23.73,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "21.11.2026",
+      "amount": -6.26,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "22.11.2026",
+      "amount": -24.05,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "24.11.2026",
+      "amount": -10.36,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "24.11.2026",
+      "amount": -5.83,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "26.11.2026",
+      "amount": -20.49,
+      "description": "Aldi",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "27.11.2026",
+      "amount": -6.63,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "28.11.2026",
+      "amount": -24.17,
+      "description": "Aldi",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "30.11.2026",
+      "amount": -16.21,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "30.11.2026",
+      "amount": -3.74,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "01.12.2026",
+      "amount": 1200,
+      "description": "Student job salary",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "02.12.2026",
+      "amount": -420,
+      "description": "Student residence rent",
+      "category": "Housing",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "03.12.2026",
+      "amount": -135,
+      "description": "Health insurance",
+      "category": "Health",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "04.12.2026",
+      "amount": -63,
+      "description": "Deutschlandticket",
+      "category": "Transport",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "07.12.2026",
+      "amount": -12.99,
+      "description": "Mobile phone plan",
+      "category": "Other",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "02.12.2026",
+      "amount": -12.76,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "03.12.2026",
+      "amount": -4.61,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "04.12.2026",
+      "amount": -16.13,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "06.12.2026",
+      "amount": -9.89,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "06.12.2026",
+      "amount": -5.36,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "08.12.2026",
+      "amount": -21.57,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "09.12.2026",
+      "amount": -3.02,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "10.12.2026",
+      "amount": -12.14,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "12.12.2026",
+      "amount": -26.82,
+      "description": "Lidl",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "12.12.2026",
+      "amount": -6.82,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "14.12.2026",
+      "amount": -14.21,
+      "description": "Aldi",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "15.12.2026",
+      "amount": -6.48,
+      "description": "Campus Mensa",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "16.12.2026",
+      "amount": -21.42,
+      "description": "REWE",
+      "category": "Groceries",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  }
+]

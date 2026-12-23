@@ -1,0 +1,244 @@
+[
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "31.10.2026",
+      "amount": 100,
+      "description": "Opening account balance",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "05.11.2026",
+      "amount": -7.99,
+      "description": "Netflix",
+      "category": "Entertainment",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "06.11.2026",
+      "amount": -6.99,
+      "description": "Spotify Student",
+      "category": "Entertainment",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "08.11.2026",
+      "amount": 80,
+      "description": "Tutoring income",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "09.11.2026",
+      "amount": -24.9,
+      "description": "University textbooks",
+      "category": "Education",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "10.11.2026",
+      "amount": -19.95,
+      "description": "Amazon stationery",
+      "category": "Shopping",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "05.11.2026",
+      "amount": -3.28,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "10.11.2026",
+      "amount": -7.93,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "15.11.2026",
+      "amount": -7.27,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "20.11.2026",
+      "amount": -3.15,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "25.11.2026",
+      "amount": -5.32,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "30.11.2026",
+      "amount": -7.4,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "23.11.2026",
+      "amount": -34.95,
+      "description": "Winter clothing",
+      "category": "Shopping",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "27.11.2026",
+      "amount": -11.5,
+      "description": "Cinema",
+      "category": "Entertainment",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "05.12.2026",
+      "amount": -7.99,
+      "description": "Netflix",
+      "category": "Entertainment",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "06.12.2026",
+      "amount": -6.99,
+      "description": "Spotify Student",
+      "category": "Entertainment",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "08.12.2026",
+      "amount": 80,
+      "description": "Tutoring income",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "09.12.2026",
+      "amount": -24.9,
+      "description": "University textbooks",
+      "category": "Education",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "10.12.2026",
+      "amount": -19.95,
+      "description": "Amazon stationery",
+      "category": "Shopping",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "05.12.2026",
+      "amount": -3.78,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "10.12.2026",
+      "amount": -6.91,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "15.12.2026",
+      "amount": -7.71,
+      "description": "Coffee shop",
+      "category": "Food & Drinks",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  }
+]

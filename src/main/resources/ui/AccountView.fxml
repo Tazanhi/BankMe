@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ui.AccountViewController" styleClass="shell">
+ <left><VBox styleClass="sidebar" spacing="16" prefWidth="174"><Label text="◆  BankMe" styleClass="brand"/><Label text="WORKSPACE" styleClass="muted"/><Button text="▦   Dashboard" onAction="#goBack" styleClass="nav" maxWidth="Infinity"/><Label text="▤   Account details" styleClass="nav-active" maxWidth="Infinity"/><Region VBox.vgrow="ALWAYS"/><Label text="BankMe • Desktop banking" styleClass="muted" wrapText="true"/></VBox></left>
+ <center><VBox spacing="12" styleClass="page"><HBox alignment="CENTER_LEFT"><VBox spacing="4"><Label fx:id="accountNameLabel" styleClass="heading"/><Label text="Manage your balance and transactions." styleClass="muted"/></VBox><Region HBox.hgrow="ALWAYS"/><Button text="＋ New transaction" onAction="#createTransaction" styleClass="primary"/></HBox>
+ <VBox styleClass="card" spacing="10"><Label text="Current balance" styleClass="muted"/><Label fx:id="balanceLabel" styleClass="metric"/></VBox>
+ <VBox styleClass="card" spacing="14" VBox.vgrow="ALWAYS"><HBox alignment="CENTER_LEFT" spacing="12"><Label text="Transaction history" styleClass="section"/><Region HBox.hgrow="ALWAYS"/><ComboBox fx:id="filterComboBox" onAction="#refreshTransactions" prefWidth="140"/><Button text="Delete selected" onAction="#deleteTransaction"/></HBox>
+ <TableView fx:id="transactionListView" VBox.vgrow="ALWAYS"><columns><TableColumn fx:id="dateColumn" text="Date" prefWidth="110" sortable="false"/><TableColumn fx:id="descriptionColumn" text="Description" prefWidth="240" sortable="false"/><TableColumn fx:id="typeColumn" text="Type" prefWidth="140" sortable="false"/><TableColumn fx:id="amountColumn" text="Amount" prefWidth="130" sortable="false"/></columns><contextMenu><ContextMenu><items><MenuItem text="Delete" onAction="#deleteTransaction"/></items></ContextMenu></contextMenu></TableView></VBox></VBox></center>
+</BorderPane>

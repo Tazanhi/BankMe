@@ -1,0 +1,35 @@
+[
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "31.10.2026",
+      "amount": 650,
+      "description": "Opening savings balance",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "12.11.2026",
+      "amount": 40,
+      "description": "Family support",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  },
+  {
+    "CLASSNAME": "Payment",
+    "INSTANCE": {
+      "date": "12.12.2026",
+      "amount": 40,
+      "description": "Family support",
+      "category": "Income",
+      "incomingInterest": 0.05,
+      "outgoingInterest": 0.1
+    }
+  }
+]

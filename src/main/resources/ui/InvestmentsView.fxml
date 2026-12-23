@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ui.FeatureController" styleClass="shell"><top><HBox spacing="16" styleClass="page" alignment="CENTER_LEFT"><Button text="← Dashboard" onAction="#back"/><VBox><Label fx:id="title" styleClass="heading"/><Label fx:id="subtitle" styleClass="muted"/></VBox></HBox></top><center><ScrollPane fitToWidth="true"><content><VBox fx:id="content" spacing="12" styleClass="page"/></content></ScrollPane></center></BorderPane>
